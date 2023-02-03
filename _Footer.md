@@ -1,0 +1,1 @@
+(c) 2023 [FingerVision Inc](https://www.fingervision.jp/).
